@@ -198,7 +198,7 @@ class _LoginScreenState extends State<LoginScreen> {
         bgColor: Colors.green,
       );
       Navigator.pushReplacementNamed(context, RoutesManager.homeScreen);
-    } on FirebaseAuthException catch (exception) {
+    } on FirebaseAuthException catch (_) {
       DialogUtils.hideDialog(context);
       DialogUtils.showToastMessage(
         message: "Wrong email or password",
