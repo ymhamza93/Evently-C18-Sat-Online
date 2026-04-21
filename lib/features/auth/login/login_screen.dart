@@ -129,7 +129,7 @@ class _LoginScreenState extends State<LoginScreen> {
                   mainAxisAlignment: MainAxisAlignment.center,
                   children: [
                     Text(
-                      "Or",
+                      appLocalizations.or,
                       style: TextStyle(
                         color: Color(0xff0E3A99),
                         fontSize: 20,
@@ -163,7 +163,7 @@ class _LoginScreenState extends State<LoginScreen> {
                       ),
                       SizedBox(width: 12.w),
                       Text(
-                        'Login with Google',
+                        appLocalizations.login_with_google,
                         style: TextStyle(
                           color: const Color(0xFF10439F),
                           fontSize: 18.sp,
