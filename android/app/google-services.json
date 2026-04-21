@@ -1,13 +1,13 @@
 {
   "project_info": {
-    "project_number": "836667225996",
-    "project_id": "evently-c18-sat-online",
-    "storage_bucket": "evently-c18-sat-online.firebasestorage.app"
+    "project_number": "901464535833",
+    "project_id": "evently-yara",
+    "storage_bucket": "evently-yara.firebasestorage.app"
   },
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:836667225996:android:455c71409f4c56ca8308a9",
+        "mobilesdk_app_id": "1:901464535833:android:f539178126fa40b8bd0b88",
         "android_client_info": {
           "package_name": "com.example.evently_sat_online"
         }
@@ -15,7 +15,7 @@
       "oauth_client": [],
       "api_key": [
         {
-          "current_key": "AIzaSyAOMO20kHief_C73mbVLfo0J6y1vtRFcOw"
+          "current_key": "AIzaSyAFBsVVak2YeXya4CTuzLIraPPNyibxUP4"
         }
       ],
       "services": {
