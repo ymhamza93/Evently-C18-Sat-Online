@@ -6,6 +6,8 @@ import 'package:evently_sat_online/model/event_model.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 
+import '../routes_manager/routes_manager.dart';
+
 class EventItem extends StatefulWidget {
    EventItem({super.key, required this.event, required this.markAsFavourite});
   EventModel event;
@@ -20,7 +22,16 @@ class _EventItemState extends State<EventItem> {
 
   @override
   Widget build(BuildContext context) {
-    return Container(
+    return  InkWell(
+        onTap: () {
+          Navigator.pushNamed(
+            context,
+            RoutesManager.eventDetails,
+            arguments: widget.event,
+          );
+        },
+        borderRadius: BorderRadius.circular(16.r),
+     child:  Container(
 
       width: double.infinity,
 
@@ -55,6 +66,7 @@ borderRadius: BorderRadius.circular(16.r),
           )
         ],
       ),
+    )
     );
   }
 

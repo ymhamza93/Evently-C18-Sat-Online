@@ -25,7 +25,6 @@ class _HomeScreenState extends State<HomeScreen> {
       extendBody: true,
       floatingActionButton: FloatingActionButton(
 
-
         onPressed: (){
           Navigator.pushNamed(context, RoutesManager.createEvent);
         }, child: Icon(Icons.add, ),),
